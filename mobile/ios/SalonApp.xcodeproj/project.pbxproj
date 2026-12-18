@@ -1,0 +1,214 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		8C704472B4C5BD244690F4A0 = {isa = PBXBuildFile; fileRef = 2CFA241A3E9E37407247B41C; };
+		71FAEF6ACFA63AB2E54DFB08 = {isa = PBXBuildFile; fileRef = 6B526751484329B79CE6BC83; };
+		8936BE69E38BE6854A0E76E2 = {isa = PBXBuildFile; fileRef = 2888DB8B49B7B89DD3323C17; };
+		8DAE25F6A63F536990EF0F64 = {isa = PBXBuildFile; fileRef = 380BBBA917E9334CB49D54EF; };
+		8AE8A65F91C1D572BA447CB7 = {isa = PBXBuildFile; fileRef = 3D963412C91D01980070932C; };
+		8B5A2DA28C73E559A0F96694 = {isa = PBXBuildFile; fileRef = F6C6A099432F8CA41DB120CC; };
+		F6B0DE4EA76460DEA2B3BE08 = {isa = PBXBuildFile; fileRef = F7B9D957D3B3C8A0416307E9; };
+		19156EEC5931C86928D58A8E = {isa = PBXBuildFile; fileRef = D554AB1BD2784ABE086B0C0A; };
+		F561F4AC40E7AB1B191ABC79 = {isa = PBXBuildFile; fileRef = B4A00CF9648E127AD22B3BE2; };
+		1E387B4F30514D28C10AD446 = {isa = PBXBuildFile; fileRef = 2603BF494DEAFD8E3CFF5B66; };
+		8D8FEEB69075268AB19106C5 = {isa = PBXBuildFile; fileRef = 9C8604096492B6CAF80AF3D0; };
+		162D836C7C50E6AD190F4643 = {isa = PBXBuildFile; fileRef = 7657EE23CC8EEB739B6ECF6F; };
+		B20563F92186107432B091DE = {isa = PBXBuildFile; fileRef = C1F0D8B2D9EF09C62BF078B5; };
+		0B986C876E3EC44800452396 = {isa = PBXBuildFile; fileRef = E8A973F5AC92DEE5E654733D; };
+		E43B49705B58DE69C20344DF = {isa = PBXBuildFile; fileRef = C94C521E489D2CFCCE4B3E73; };
+		F2B245705543FFAC8B63A6D4 = {isa = PBXBuildFile; fileRef = 4C27CE44100F2B6B7C005B9A; };
+		A6070B9CF28E71610AA267AE = {isa = PBXBuildFile; fileRef = 59DAA59D477A91E75E0468AF; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F5BF48AA40CAD7891EB709FC = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SalonApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		770C5B730A8FBE3C009C5372 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E8A973F5AC92DEE5E654733D = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		9DA8902E0454F28C28D558AE = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SalonApp.entitlements; sourceTree = "<group>"; };
+		2CFA241A3E9E37407247B41C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SalonAppApp.swift; sourceTree = "<group>"; };
+		59DAA59D477A91E75E0468AF = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6B526751484329B79CE6BC83 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		2888DB8B49B7B89DD3323C17 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Format.swift; sourceTree = "<group>"; };
+		380BBBA917E9334CB49D54EF = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		3D963412C91D01980070932C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		C94C521E489D2CFCCE4B3E73 = {isa = PBXFileReference; lastKnownFileType = file; path = Montserrat.ttf; sourceTree = "<group>"; };
+		4C27CE44100F2B6B7C005B9A = {isa = PBXFileReference; lastKnownFileType = file; path = PlayfairDisplay.ttf; sourceTree = "<group>"; };
+		F6C6A099432F8CA41DB120CC = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentsView.swift; sourceTree = "<group>"; };
+		F7B9D957D3B3C8A0416307E9 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		D554AB1BD2784ABE086B0C0A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookingView.swift; sourceTree = "<group>"; };
+		B4A00CF9648E127AD22B3BE2 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		2603BF494DEAFD8E3CFF5B66 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessagesView.swift; sourceTree = "<group>"; };
+		9C8604096492B6CAF80AF3D0 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		7657EE23CC8EEB739B6ECF6F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		C1F0D8B2D9EF09C62BF078B5 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {isa = PBXGroup; children = (
+				D71E2424D90A05FA0624A61D,
+				86024CAD1E83101D97359D73,
+			); sourceTree = "<group>"; };
+		86024CAD1E83101D97359D73 = {isa = PBXGroup; children = (
+				F5BF48AA40CAD7891EB709FC,
+			); name = Products; sourceTree = "<group>"; };
+		D71E2424D90A05FA0624A61D = {isa = PBXGroup; children = (
+				35D315DEBBF45F223B169A61,
+				BDE2ED5DE00E597790AEE18E,
+				38DF21AEF4612506D6BE5CBE,
+				770C5B730A8FBE3C009C5372,
+				E8A973F5AC92DEE5E654733D,
+				9DA8902E0454F28C28D558AE,
+				2CFA241A3E9E37407247B41C,
+				59DAA59D477A91E75E0468AF,
+			); path = SalonApp; sourceTree = "<group>"; };
+		35D315DEBBF45F223B169A61 = {isa = PBXGroup; children = (
+				6B526751484329B79CE6BC83,
+				2888DB8B49B7B89DD3323C17,
+				380BBBA917E9334CB49D54EF,
+				3D963412C91D01980070932C,
+			); path = Core; sourceTree = "<group>"; };
+		BDE2ED5DE00E597790AEE18E = {isa = PBXGroup; children = (
+				C94C521E489D2CFCCE4B3E73,
+				4C27CE44100F2B6B7C005B9A,
+			); path = Fonts; sourceTree = "<group>"; };
+		38DF21AEF4612506D6BE5CBE = {isa = PBXGroup; children = (
+				F6C6A099432F8CA41DB120CC,
+				F7B9D957D3B3C8A0416307E9,
+				D554AB1BD2784ABE086B0C0A,
+				B4A00CF9648E127AD22B3BE2,
+				2603BF494DEAFD8E3CFF5B66,
+				9C8604096492B6CAF80AF3D0,
+				7657EE23CC8EEB739B6ECF6F,
+				C1F0D8B2D9EF09C62BF078B5,
+			); path = Views; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D = {isa = PBXNativeTarget; buildConfigurationList = 7CFCAAA280ADA50A774EA8B7; buildPhases = (
+				F2AB5FB218DA8B84623F4557,
+				4F6F5CC3FCCF73F75AE9CCF4,
+				55B558C7EF820E6E00E5993B,
+			); buildRules = (
+			); dependencies = (
+			); name = SalonApp; productName = SalonApp; productReference = F5BF48AA40CAD7891EB709FC; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1600; LastUpgradeCheck = 1600; TargetAttributes = { 42AEFBAE01D2DFD981F7DA7D = { CreatedOnToolsVersion = 16.0; }; }; }; buildConfigurationList = 927FED1AB2217D3B3EC771F8; compatibilityVersion = "Xcode 14.0"; developmentRegion = de; hasScannedForEncodings = 0; knownRegions = (
+				de,
+				Base,
+			); mainGroup = 2B731CEFC6751AAE0EC69B98; productRefGroup = 86024CAD1E83101D97359D73; projectDirPath = ""; projectRoot = ""; targets = (
+				42AEFBAE01D2DFD981F7DA7D,
+			); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+				0B986C876E3EC44800452396,
+				E43B49705B58DE69C20344DF,
+				F2B245705543FFAC8B63A6D4,
+				A6070B9CF28E71610AA267AE,
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+				8C704472B4C5BD244690F4A0,
+				71FAEF6ACFA63AB2E54DFB08,
+				8936BE69E38BE6854A0E76E2,
+				8DAE25F6A63F536990EF0F64,
+				8AE8A65F91C1D572BA447CB7,
+				8B5A2DA28C73E559A0F96694,
+				F6B0DE4EA76460DEA2B3BE08,
+				19156EEC5931C86928D58A8E,
+				F561F4AC40E7AB1B191ABC79,
+				1E387B4F30514D28C10AD446,
+				8D8FEEB69075268AB19106C5,
+				162D836C7C50E6AD190F4643,
+				B20563F92186107432B091DE,
+			); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0D80CF2E99CB896F052A672E = {isa = XCBuildConfiguration; buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				SA_API_BASE_URL = "https://example.com/app-api.php";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				ONLY_ACTIVE_ARCH = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+			}; name = Debug; };
+		6EEC4ADF0F4E8408C45A2117 = {isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SalonApp/SalonApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = SalonApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = de.salonapp.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				ENABLE_PREVIEWS = YES;
+			}; name = Debug; };
+		F56E1F73AFB83E721923A128 = {isa = XCBuildConfiguration; buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				SA_API_BASE_URL = "https://example.com/app-api.php";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			}; name = Release; };
+		82835AA635DE90C62812A8DF = {isa = XCBuildConfiguration; buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = SalonApp/SalonApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = SalonApp/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = de.salonapp.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = 1;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				ENABLE_PREVIEWS = YES;
+			}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		927FED1AB2217D3B3EC771F8 = {isa = XCConfigurationList; buildConfigurations = (
+				0D80CF2E99CB896F052A672E,
+				F56E1F73AFB83E721923A128,
+			); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		7CFCAAA280ADA50A774EA8B7 = {isa = XCConfigurationList; buildConfigurations = (
+				6EEC4ADF0F4E8408C45A2117,
+				82835AA635DE90C62812A8DF,
+			); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595;
+}

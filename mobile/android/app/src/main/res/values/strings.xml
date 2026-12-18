@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Standardsprache: Deutsch. Übersetzungen als values-en/strings.xml, values-ar/strings.xml anlegen. -->
+<resources>
+    <string name="app_name">Mein Salon</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Start</string>
+    <string name="nav_book">Buchen</string>
+    <string name="nav_appointments">Termine</string>
+    <string name="nav_messages">Nachrichten</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Allgemein -->
+    <string name="retry">Erneut versuchen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="ok">OK</string>
+    <string name="back">Zurück</string>
+    <string name="save">Speichern</string>
+    <string name="loading">Wird geladen…</string>
+    <string name="refresh">Aktualisieren</string>
+    <string name="error_network">Keine Verbindung zum Server. Bitte prüfen Sie Ihre Internetverbindung.</string>
+    <string name="error_generic">Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.</string>
+    <string name="session_expired">Ihre Sitzung ist abgelaufen. Bitte melden Sie sich erneut an.</string>
+    <string name="call_salon">Salon anrufen</string>
+    <string name="minutes_short">%1$d Min.</string>
+    <string name="time_range">%1$s – %2$s Uhr</string>
+    <string name="price_on_request">Preis nach Absprache</string>
+
+    <!-- Anmeldung -->
+    <string name="login_title">Willkommen bei Mein Salon</string>
+    <string name="login_subtitle">Melden Sie sich mit Ihrer Mobilnummer an. Wir senden Ihnen einen Code per SMS – ein Passwort brauchen Sie nicht.</string>
+    <string name="phone_label">Mobilnummer</string>
+    <string name="phone_hint">z. B. 0151 12345678</string>
+    <string name="send_code">Code per SMS senden</string>
+    <string name="code_title">Code eingeben</string>
+    <string name="code_subtitle">Wir haben einen 6-stelligen Code an %1$s gesendet.</string>
+    <string name="code_label">Bestätigungscode</string>
+    <string name="verify">Anmelden</string>
+    <string name="resend_code">Neuen Code anfordern</string>
+    <string name="change_number">Andere Nummer verwenden</string>
+    <string name="login_privacy_note">Mit der Anmeldung akzeptieren Sie unsere Datenschutzerklärung. Ihre bisherigen Online-Termine mit dieser Nummer werden automatisch angezeigt.</string>
+    <string name="privacy">Datenschutz</string>
+    <string name="imprint">Impressum</string>
+    <string name="profile_setup_title">Wie dürfen wir Sie nennen?</string>
+    <string name="profile_setup_subtitle">Ihr Name wird für Ihre Terminbuchungen verwendet.</string>
+    <string name="first_name">Vorname</string>
+    <string name="last_name">Nachname</string>
+    <string name="continue_label">Weiter</string>
+
+    <!-- Start -->
+    <string name="home_greeting">Hallo %1$s!</string>
+    <string name="home_greeting_plain">Willkommen!</string>
+    <string name="home_tagline">Ihr Friseur in Ihrer Stadt</string>
+    <string name="home_next_appointment">Ihr nächster Termin</string>
+    <string name="home_no_appointment">Sie haben aktuell keinen anstehenden Termin.</string>
+    <string name="home_book_cta">Termin buchen</string>
+    <string name="home_message_cta">Nachricht an den Salon</string>
+    <string name="home_opening_hours">Öffnungszeiten</string>
+    <string name="home_contact">Kontakt</string>
+    <string name="closed">Geschlossen</string>
+    <string name="open_maps">Route planen</string>
+    <string name="unread_banner">Sie haben %1$d ungelesene Nachricht(en).</string>
+
+    <!-- Wochentage -->
+    <string name="day_mon">Montag</string>
+    <string name="day_tue">Dienstag</string>
+    <string name="day_wed">Mittwoch</string>
+    <string name="day_thu">Donnerstag</string>
+    <string name="day_fri">Freitag</string>
+    <string name="day_sat">Samstag</string>
+    <string name="day_sun">Sonntag</string>
+
+    <!-- Buchen -->
+    <string name="book_title">Termin buchen</string>
+    <string name="change_title">Termin ändern</string>
+    <string name="change_info">Wählen Sie einen neuen Wunschtermin. Ihr bisheriger Termin bleibt bestehen, bis der Salon die Änderung bestätigt.</string>
+    <string name="book_who">Für wen ist der Termin?</string>
+    <string name="type_man">Herr</string>
+    <string name="type_child">Kind</string>
+    <string name="book_service">Leistung</string>
+    <string name="book_day">Tag</string>
+    <string name="book_time">Uhrzeit</string>
+    <string name="book_no_slots">An diesem Tag ist leider keine Uhrzeit mehr frei.</string>
+    <string name="book_closed">An diesem Tag ist der Salon geschlossen.</string>
+    <string name="book_person_name">Name der Person</string>
+    <string name="book_summary">Zusammenfassung</string>
+    <string name="book_confirm">Verbindlich anfragen</string>
+    <string name="change_confirm">Änderung anfragen</string>
+    <string name="book_pending_note">Online-Buchungen werden vom Salon bestätigt. Sie erhalten eine Benachrichtigung, sobald Ihr Termin angenommen wurde.</string>
+    <string name="book_success_title">Anfrage gesendet</string>
+    <string name="book_slot_taken">Diese Uhrzeit ist leider nicht mehr frei. Bitte wählen Sie eine andere.</string>
+    <string name="today">Heute</string>
+    <string name="tomorrow">Morgen</string>
+
+    <!-- Termine -->
+    <string name="appointments_title">Meine Termine</string>
+    <string name="tab_upcoming">Anstehend</string>
+    <string name="tab_past">Vergangen</string>
+    <string name="tab_cancelled">Abgesagt</string>
+    <string name="appointments_empty_upcoming">Keine anstehenden Termine.</string>
+    <string name="appointments_empty_past">Keine vergangenen Termine.</string>
+    <string name="appointments_empty_cancelled">Keine abgesagten Termine.</string>
+    <string name="status_pending">Wartet auf Bestätigung</string>
+    <string name="status_confirmed">Bestätigt</string>
+    <string name="status_cancelled">Abgesagt</string>
+    <string name="status_rejected">Nicht angenommen</string>
+    <string name="status_rescheduled">Verschoben</string>
+    <string name="status_completed">Erledigt</string>
+    <string name="status_past">Vergangen</string>
+    <string name="status_no_show">Nicht erschienen</string>
+    <string name="appointment_detail">Termindetails</string>
+    <string name="detail_service">Leistung</string>
+    <string name="detail_when">Datum &amp; Uhrzeit</string>
+    <string name="detail_duration">Dauer</string>
+    <string name="detail_price">Preis</string>
+    <string name="detail_person">Person</string>
+    <string name="detail_pending_change">Änderungsanfrage auf %1$s offen – wartet auf Bestätigung.</string>
+    <string name="action_cancel_appointment">Termin stornieren</string>
+    <string name="action_change_appointment">Termin ändern</string>
+    <string name="action_message_about">Nachricht zu diesem Termin</string>
+    <string name="cancel_confirm_title">Termin wirklich stornieren?</string>
+    <string name="cancel_confirm_text">Ihr Termin am %1$s wird storniert. Dies kann nicht rückgängig gemacht werden.</string>
+    <string name="cancel_confirm_yes">Ja, stornieren</string>
+    <string name="cancel_keep">Termin behalten</string>
+    <string name="too_late_info">Änderungen und Stornierungen sind online nur bis %1$s Stunden vor dem Termin möglich. Bitte rufen Sie uns an.</string>
+    <string name="cancel_success">Ihr Termin wurde storniert.</string>
+
+    <!-- Nachrichten -->
+    <string name="messages_title">Nachrichten</string>
+    <string name="messages_empty">Noch keine Nachrichten. Schreiben Sie uns bei Fragen jederzeit.</string>
+    <string name="new_enquiry">Neue Anfrage</string>
+    <string name="general_enquiry">Allgemeine Anfrage</string>
+    <string name="message_placeholder">Nachricht schreiben…</string>
+    <string name="send">Senden</string>
+    <string name="you">Sie</string>
+    <string name="salon">Mein Salon</string>
+    <string name="msg_sending">Wird gesendet…</string>
+    <string name="msg_sent">Gesendet</string>
+    <string name="msg_read">Gelesen</string>
+    <string name="msg_failed">Nicht gesendet – tippen zum Wiederholen</string>
+    <string name="load_older">Ältere Nachrichten laden</string>
+    <string name="conversation_empty">Schreiben Sie Ihre erste Nachricht. Wir antworten so schnell wie möglich.</string>
+
+    <!-- Profil -->
+    <string name="profile_title">Profil &amp; Einstellungen</string>
+    <string name="profile_phone">Verifizierte Mobilnummer</string>
+    <string name="profile_saved">Gespeichert.</string>
+    <string name="notifications">Benachrichtigungen</string>
+    <string name="notif_appointments">Terminbestätigungen und -änderungen</string>
+    <string name="notif_messages">Neue Nachrichten vom Salon</string>
+    <string name="notif_permission_hint">Benachrichtigungen sind in den Systemeinstellungen deaktiviert.</string>
+    <string name="notif_permission_button">Benachrichtigungen erlauben</string>
+    <string name="logout">Abmelden</string>
+    <string name="delete_account">App-Konto löschen</string>
+    <string name="delete_account_title">App-Konto löschen?</string>
+    <string name="delete_account_text">Ihr App-Konto, Ihre Nachrichten und Ihre Geräte-Registrierung werden gelöscht. Bereits gebuchte Termine bleiben beim Salon bestehen.</string>
+    <string name="delete_account_confirm">Endgültig löschen</string>
+    <string name="app_version">Version %1$s</string>
+
+    <!-- Benachrichtigungskanäle -->
+    <string name="channel_appointments">Termine</string>
+    <string name="channel_messages">Nachrichten</string>
+</resources>
